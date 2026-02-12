@@ -1,0 +1,35 @@
+Task 1: Login
+
+
+{
+    "message": "OTP sent",
+    "loginSessionId": "0eaxut"
+}
+
+
+Task 2:Verify OTP
+
+{
+    "message": "OTP verified",
+    "sessionId": "0eaxut"
+}
+
+Task 3: Get Token
+
+{
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InBhbmRleWRvcmVhbW9uNDY0QGdtYWlsLmNvbSIsInNlc3Npb25JZCI6IjBlYXh1dCIsImlhdCI6MTc3MDkwODAyMSwiZXhwIjoxNzcwOTA4OTIxfQ.yDqDQrrTqnZhR-rUoM8kKldE2xH6j4GdAEgChqSpQ7Q",
+    "expires_in": 900
+}
+
+Task 4: Protected Route
+
+{
+    "message": "Access granted",
+    "user": {
+        "email": "pandeydoreamon464@gmail.com",
+        "sessionId": "0eaxut",
+        "iat": 1770908021,
+        "exp": 1770908921
+    },
+    "success_flag": "FLAG-cGFuZGV5ZG9yZWFtb240NjRAZ21haWwuY29tX0NPTVBMRVRFRF9BU1NJR05NRU5U"
+}
