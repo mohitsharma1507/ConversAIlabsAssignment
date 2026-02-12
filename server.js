@@ -89,7 +89,7 @@ app.post("/auth/verify-otp", (req, res) => {
     res.cookie("session_token", loginSessionId, {
       httpOnly: true,
       secure: process.env.NODE_ENV === "production",
-      maxAge: 35 * 60 * 1000, // 15 minutes
+      maxAge: 35 * 60 * 1000, // 35 minutes
     });
 
     delete otpStore[loginSessionId];
